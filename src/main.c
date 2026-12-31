@@ -1,12 +1,3 @@
-Abaixo está o src/main.c completo e pronto para copiar e salvar no seu repositório do GitHub (este chat não gera anexo binário direto para download, então o caminho para baixar o rom.bin compilado é colar o código em src/main.c e baixar o artefato alikhin_1810_rom na aba Actions).
-Esta versão mantém os tiles gráficos na VRAM, as 10 fases, os 10 chefões, as 4 armas, a magia Eskeleton of Death, o menu de dificuldade e som no START e adiciona um sequenciador de música sombria no chip PSG do Mega Drive:
-• Canal 1 (melodia) e Canal 2 (baixo) tocam continuamente a marcha fúnebre em Ré menor durante as fases.
-• Quando o chefão aparece, a trilha muda automaticamente para um tema mais rápido e tenso.
-• Canal 0 fica reservado para os efeitos sonoros (golpe, pulo, dano e invocação) sem cortar a música, e o controle B na tela de pausa (START) ajusta o volume ou desliga o áudio inteiro.
-
-Código completo (src/main.c)
-
-c
 #include <genesis.h>
 
 #define MAX_WEAPONS 4
