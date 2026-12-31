@@ -672,14 +672,3 @@ SYS_doVBlankProcess();
 }
 return 0;
 }
-
-### Como baixar a nova ROM compilada
-1. No GitHub, abra `src/main.c` no seu repositório `alikhin-1810.`, toque no lápis (**Edit file**), cole o código acima e toque em **Commit changes** duas vezes.
-2. Abra a aba **Actions**, entre na execução nova assim que ficar verde, role até **Artifacts** e baixe **`alikhin_1810_rom`**.
-3. Extraia o `.zip` baixado, pegue o arquivo `rom.bin` e abra no **Nostalgia MD** (se o som não tocar de cara, confira se o áudio do app não está no mudo).
-
-<FollowUp>
-Se você quiser melhorar ainda mais o jogo depois de testar, posso:
-* Criar uma **melodia diferente para cada uma das 10 fases** no sequenciador PSG
-* Adicionar **quadros de animação de caminhada** para Alikhin e para os soldados mortos-vivos
-</FollowUp>
