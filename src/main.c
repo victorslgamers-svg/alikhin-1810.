@@ -1,4 +1,3 @@
-typedef signed char s8;
 #include <genesis.h>
 
 #define MAX_WEAPONS 4
