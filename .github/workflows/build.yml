@@ -8,7 +8,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: https://gitlab.com
+      image: registry.gitlab.com/doragasu/docker-sgdk:v1.80
       options: --user root
     steps:
       - name: Baixar codigo
