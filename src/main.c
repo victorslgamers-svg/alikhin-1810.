@@ -401,7 +401,6 @@ static void drawEntities(void) {
         }
     }
 
-Use o código com cuidado.
 for (u16 i = 0; i < MAX_SUMMONS; i++) {
 if (!summons[i].active) continue;
 s16 kcol = fix16ToInt(summons[i].x) / 8;
