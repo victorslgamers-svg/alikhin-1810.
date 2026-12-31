@@ -15,9 +15,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Compilar com SGDK
-        run: |
-          git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          make -f "${GDK:-/sgdk}/makefile.gen" release
+        run: make -f "${GDK:-/sgdk}/makefile.gen" release
 
       - name: Publicar ROM
         uses: actions/upload-artifact@v4
